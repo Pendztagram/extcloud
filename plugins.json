@@ -306,10 +306,10 @@
     },
     {
         "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://idlixian.com&size=16",
-        "fileHash": "sha256-2e8b39f152d547ca6310c50fae4d7147b98423a0ec1e5c05d309db415852c203",
+        "fileHash": "sha256-3429b43fe4c7fc5c238686d3c3e341d1807e0c29d8d005d9642a2666e1281b78",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 73345,
+        "fileSize": 73122,
         "status": 1,
         "language": "id",
         "authors": [
@@ -321,7 +321,7 @@
             "Anime",
             "AsianDrama"
         ],
-        "version": 10,
+        "version": 11,
         "internalName": "IdlixProvider",
         "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/IdlixProvider.cs3",
         "name": "IdlixProvider"
@@ -843,10 +843,10 @@
     },
     {
         "iconUrl": "https://github.com/duro92/ExtCloud/blob/main/SoraStream/Icon.png",
-        "fileHash": "sha256-6222961189f0a6ef1cc58d0d9ff66103099d9da73eaa27a94d728e0f945ec8bc",
+        "fileHash": "sha256-b577f973293b161d593a032bfdb7a9108453eed8267087f3ec302ba730ef9158",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 329779,
+        "fileSize": 329839,
         "status": 1,
         "language": "en",
         "authors": [
@@ -859,7 +859,7 @@
             "Anime",
             "Movie"
         ],
-        "version": 245,
+        "version": 246,
         "internalName": "SoraStream",
         "description": "#1 best extention based on MultiAPI",
         "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/SoraStream.cs3",
