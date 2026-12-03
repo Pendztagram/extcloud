@@ -306,10 +306,10 @@
     },
     {
         "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://idlixian.com&size=16",
-        "fileHash": "sha256-1d95fe0eda7f68bc2b8ab6fcebda9be3580f8ce8305bc57025c1b1915b46cc2c",
+        "fileHash": "sha256-6601120c8fc6e5f9cdea7cc2cb860d35ada745468d628694c4ada2500ede0b28",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 80315,
+        "fileSize": 80202,
         "status": 1,
         "language": "id",
         "authors": [
