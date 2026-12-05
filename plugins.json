@@ -241,28 +241,6 @@
         "name": "FreeReels"
     },
     {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://gomunime.top&size=%size%",
-        "fileHash": "sha256-4ce2b7d35900c32e882077098a187bd5bb32f094ee9079bb2c4d649f3d5fd2eb",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 30949,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "Anime",
-            "AnimeMovie",
-            "OVA"
-        ],
-        "version": 1,
-        "internalName": "GomunimeProvider",
-        "description": "Gomunime",
-        "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/GomunimeProvider.cs3",
-        "name": "GomunimeProvider"
-    },
-    {
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://v8.hidoristream.online&size=%size%",
         "fileHash": "sha256-75f341f419e68003c98b1108f7dff9b2055622bb68f41b4fc5911dec3e8fed67",
         "apiVersion": 1,
@@ -459,10 +437,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=tv7.lk21.am.in&sz=%size%",
-        "fileHash": "sha256-f9a8c6933189d18c786bf1eceedcf2ff61fa8c61720de1201c7ced2bb2289cb3",
+        "fileHash": "sha256-50229e35fe9bbbed12b457991b1b073f49ead9cd52c2d888442a0608736c2e24",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 67069,
+        "fileSize": 68964,
         "status": 1,
         "language": "id",
         "authors": [
@@ -565,27 +543,6 @@
         "name": "Ngefilm"
     },
     {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://nimegami.id&size=%size%",
-        "fileHash": "sha256-cbea6580e562d89fe408aeaa8107d6b90c6d7f7c424fe8fad010902e9a7f3526",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 38058,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "duro92"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "OVA",
-            "Anime"
-        ],
-        "version": 1,
-        "internalName": "NimegamiProvider",
-        "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/NimegamiProvider.cs3",
-        "name": "NimegamiProvider"
-    },
-    {
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://nomat.site&size=%size%",
         "fileHash": "sha256-5176ebfdf9527ed152dc3def21390b5ed49884be635db590669ca7c1997b9ba2",
         "apiVersion": 1,
@@ -627,28 +584,6 @@
         "internalName": "NontonAnimeIDProvider",
         "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/NontonAnimeIDProvider.cs3",
         "name": "NontonAnimeIDProvider"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://anime.oploverz.ac&size=%size%",
-        "fileHash": "sha256-a9ec01efd9d2049c62491c097f51a8e8c9cd94cfef81467752d6e854040b48e9",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 27033,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92",
-            "CodeSanzz"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "Anime",
-            "OVA"
-        ],
-        "version": 31,
-        "internalName": "OploverzProvider",
-        "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/OploverzProvider.cs3",
-        "name": "OploverzProvider"
     },
     {
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://45.11.57.243&size=%size%",
@@ -865,27 +800,6 @@
         "description": "Stremio/Cinemeta catalog provider. Opens titles in Web Stremio; stream links depend on the user's Stremio add-ons.",
         "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/StremioProvider.cs3",
         "name": "StremioProvider"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://tensei.club&size=%size%",
-        "fileHash": "sha256-b3fd1f11b91fff4ba5231c32e1ef98c09e2ecc5c49576efda6e6a98cfe3e0581",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 35538,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "duro92"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "OVA",
-            "Anime"
-        ],
-        "version": 1,
-        "internalName": "TenseiProvider",
-        "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/TenseiProvider.cs3",
-        "name": "TenseiProvider"
     },
     {
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://winbu.net&size=%size%",
