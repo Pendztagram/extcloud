@@ -152,26 +152,6 @@
         "name": "Anoboy"
     },
     {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://azmovies.to&size=%size%",
-        "fileHash": "sha256-681f09d3c293dd0608f0e64614f9e5d13661743908ec2f751fa858c5d5d8fd43",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 61444,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "Movie"
-        ],
-        "version": 1,
-        "internalName": "Azmovies",
-        "description": "Azmovies",
-        "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/Azmovies.cs3",
-        "name": "Azmovies"
-    },
-    {
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://donghub.vip&size=%size%",
         "fileHash": "sha256-8102602f263c5e9ab904df3381930513bcf61a3702d936abce7a3ca828c13c85",
         "apiVersion": 1,
@@ -500,10 +480,10 @@
     },
     {
         "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ssstik.tv&size=16",
-        "fileHash": "sha256-367b50056848df56905fc478ad0c038c9f206a0a1212eac43b0dce4e8a92895d",
+        "fileHash": "sha256-cc9c361e92b4fc3cf027b5ff7eb58d4f1fc9ca399374f31d143b75095fb44b2b",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 33793,
+        "fileSize": 29310,
         "status": 1,
         "language": "id",
         "authors": [
@@ -928,27 +908,5 @@
         "description": "Winbu",
         "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/Winbu.cs3",
         "name": "Winbu"
-    },
-    {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://zoronime.online&size=%size%",
-        "fileHash": "sha256-b1aa7bda25bd1a148c98a239c6f6d0419d1330f08bdf95776e839fcaae506d64",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 38281,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Duro92"
-        ],
-        "tvTypes": [
-            "Anime",
-            "AnimeMovie",
-            "OVA"
-        ],
-        "version": 1,
-        "internalName": "ZoronimeProvider",
-        "description": "Zoronime",
-        "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/ZoronimeProvider.cs3",
-        "name": "ZoronimeProvider"
     }
 ]
