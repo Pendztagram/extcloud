@@ -437,10 +437,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=tv7.lk21.am.in&sz=%size%",
-        "fileHash": "sha256-50229e35fe9bbbed12b457991b1b073f49ead9cd52c2d888442a0608736c2e24",
+        "fileHash": "sha256-c1b260c6f50372ed400998fad6c341bc77dc8a3cf80e275a7f1b2e551ce02f59",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 68964,
+        "fileSize": 70707,
         "status": 1,
         "language": "id",
         "authors": [
@@ -781,29 +781,8 @@
         "name": "SoraStream"
     },
     {
-        "iconUrl": "https://www.stremio.com/website/stremio-logo-small.png",
-        "fileHash": "sha256-737cc1adaec14172434053eb7f768bc051488158a2942ab57685b341942612ed",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 30927,
-        "status": 3,
-        "language": "en",
-        "authors": [
-            "duro92"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 1,
-        "internalName": "StremioProvider",
-        "description": "Stremio/Cinemeta catalog provider. Opens titles in Web Stremio; stream links depend on the user's Stremio add-ons.",
-        "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/StremioProvider.cs3",
-        "name": "StremioProvider"
-    },
-    {
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://winbu.net&size=%size%",
-        "fileHash": "sha256-c96b22b9b1ee75f4a0155bbe674a4420c0fc7b7f2b927ba57c186fbd2f2f21ae",
+        "fileHash": "sha256-f2d90ec7261ed75b81053eca01ee06dafcc51c77ff023326d70ad095ece05c1d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
         "fileSize": 33573,
