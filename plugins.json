@@ -823,10 +823,10 @@
     },
     {
         "iconUrl": "https://github.com/duro92/ExtCloud/blob/main/SoraStream/Icon.png",
-        "fileHash": "sha256-37741c8d044a98fac30e3eb3efffbe14336ec09a595377f7a77db7a9df65a6f7",
+        "fileHash": "sha256-25c9e2f22b76f79d80a91ce4caa786bdc1ad6dfe08066049dfe4a77e162390d4",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 336907,
+        "fileSize": 337207,
         "status": 1,
         "language": "en",
         "authors": [
