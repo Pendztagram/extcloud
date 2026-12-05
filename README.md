@@ -55,14 +55,6 @@ Agar SoraStream dapat bekerja dengan optimal, masukkan **Penguplay Token**
 
 ---
 
-# 💬 Telegram
-
-Diskusi, update repository, request extension, dan bantuan:
-
-https://t.me/extcloudid
-
----
-
 # ❤️ Support
 
 Jika repository ini bermanfaat, Anda dapat mendukung pengembangan melalui Saweria.
