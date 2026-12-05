@@ -480,10 +480,10 @@
     },
     {
         "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ssstik.tv&size=16",
-        "fileHash": "sha256-13d4db8d5270835077eb022741bbbaaf00ac52bcb64013f1d8e4b99b71a94c5d",
+        "fileHash": "sha256-6560dbef33bb332c6dad96776b5572725fb678f121ef190cba4c93681cb6b7c3",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 36440,
+        "fileSize": 44989,
         "status": 1,
         "language": "id",
         "authors": [
