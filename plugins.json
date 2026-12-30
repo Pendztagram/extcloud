@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://anichin.club&size=%size%",
-        "fileHash": "sha256-021e8621152d33ebac2dd1fcf0c9c26ce6767e16045178e7df66377f7a5894b2",
+        "fileHash": "sha256-2364a39cb69522dc4b50102365bf655398c46491558198b1abed89fbad1269cc",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 33866,
+        "fileSize": 39017,
         "status": 1,
         "language": "id",
         "authors": [
@@ -16,7 +16,7 @@
             "Anime",
             "Cartoon"
         ],
-        "version": 25,
+        "version": 28,
         "internalName": "AnichinMoe",
         "description": "Anichin Moe",
         "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/AnichinMoe.cs3",
@@ -44,11 +44,11 @@
         "name": "AnikageProvider"
     },
     {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://v1.animasu.top&size=%size%",
-        "fileHash": "sha256-f919ea983b6641131751f5f4228a41a55d6de5195f74395ba4b7c760357b8ef1",
+        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://v18.animasu.dog&size=%size%",
+        "fileHash": "sha256-79b3e2b6b4aa3fdf82bdb48797e9d1d12422d518c468dbfe7c44db6beb59412e",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 26070,
+        "fileSize": 26106,
         "status": 1,
         "language": "id",
         "authors": [
@@ -59,17 +59,17 @@
             "OVA",
             "Anime"
         ],
-        "version": 2,
+        "version": 4,
         "internalName": "Animasu",
         "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/Animasu.cs3",
         "name": "Animasu"
     },
     {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://154.26.137.28&size=%size%",
-        "fileHash": "sha256-be54b287d5808ea726e4509897664bc1d34261e702ba139376e3f4f125e8aea8",
+        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://anisail.com&size=%size%",
+        "fileHash": "sha256-f029268d26a9a3a90a585c18ccfcd9d822acee33845ca704d42943f9e4cf7091",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 60479,
+        "fileSize": 62576,
         "status": 1,
         "language": "id",
         "authors": [
@@ -80,7 +80,7 @@
             "Anime",
             "OVA"
         ],
-        "version": 2,
+        "version": 3,
         "internalName": "AnimeSailProvider",
         "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/AnimeSailProvider.cs3",
         "name": "AnimeSailProvider"
@@ -109,10 +109,10 @@
     },
     {
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://anizone.to&size=%size%",
-        "fileHash": "sha256-c43aaaa96e20cf1a5e12811650984550029c90d23ff21fe4d2c8a09d0a737c50",
+        "fileHash": "sha256-2f9cf3cc32fc471fb72d588158c53ec577453a8de69a42f24e9c83845a083b5c",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 21481,
+        "fileSize": 28314,
         "status": 1,
         "language": "en",
         "authors": [
@@ -123,7 +123,7 @@
             "AnimeMovie",
             "OVA"
         ],
-        "version": 1,
+        "version": 5,
         "internalName": "AniZoneProvider",
         "description": "AniZone",
         "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/AniZoneProvider.cs3",
@@ -152,11 +152,11 @@
         "name": "Anoboy"
     },
     {
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://donghub.vip&size=%size%",
-        "fileHash": "sha256-8102602f263c5e9ab904df3381930513bcf61a3702d936abce7a3ca828c13c85",
+        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://donghive.vip&size=%size%",
+        "fileHash": "sha256-439cdde0329700860bd5ff2d4fb3bba5fd071ef96311d5974fd82d60035b6641",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 18873,
+        "fileSize": 19593,
         "status": 1,
         "language": "id",
         "authors": [
@@ -168,7 +168,7 @@
             "Anime",
             "Cartoon"
         ],
-        "version": 6,
+        "version": 8,
         "internalName": "Donghub",
         "description": "Anime and Movies",
         "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/Donghub.cs3",
@@ -264,14 +264,14 @@
     },
     {
         "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://idlixian.com&size=16",
-        "fileHash": "sha256-fc5acad8d6ab0ed61f338c4732c2ba73339151db6733a6e917f5fc3ca88282b8",
+        "fileHash": "sha256-e67390c0ce56178203bf7b010098f59987bdde8407c68c73ac33b1e2f3bd465b",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 84699,
+        "fileSize": 94755,
         "status": 1,
         "language": "id",
         "authors": [
-            "Hexated,Phisher98"
+            "CV. SUMBER ARTHA"
         ],
         "tvTypes": [
             "TvSeries",
@@ -279,7 +279,7 @@
             "Anime",
             "AsianDrama"
         ],
-        "version": 12,
+        "version": 31,
         "internalName": "IdlixProvider",
         "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/IdlixProvider.cs3",
         "name": "IdlixProvider"
@@ -308,10 +308,10 @@
     },
     {
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sv4.kazefuri.cloud&size=%size%",
-        "fileHash": "sha256-d2e2c7a158c26ac9bbed51932a1cd77e84f2a78a42e106844c43f870cdd683ae",
+        "fileHash": "sha256-5064ec60a1636cab51e33e7ba1e77c695f6df4aeba7c98c30d08e707ea189791",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 42943,
+        "fileSize": 47311,
         "status": 1,
         "language": "id",
         "authors": [
@@ -322,7 +322,7 @@
             "OVA",
             "Anime"
         ],
-        "version": 1,
+        "version": 7,
         "internalName": "KazefuriProvider",
         "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/KazefuriProvider.cs3",
         "name": "KazefuriProvider"
@@ -372,10 +372,10 @@
     },
     {
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://v17.kuramanime.ink&size=%size%",
-        "fileHash": "sha256-2c1d61e7437237cde96f3bc47c8e044192a72eb7ac006ac073cee79f72360bda",
+        "fileHash": "sha256-e33af85b2e160fd6da683d2b6bac51407aa1308029b7f4d66e99649cfeb62dc8",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 50195,
+        "fileSize": 50515,
         "status": 1,
         "language": "id",
         "authors": [
@@ -386,17 +386,17 @@
             "AnimeMovie",
             "OVA"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "Kuramanime",
         "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/Kuramanime.cs3",
         "name": "Kuramanime"
     },
     {
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://kuronime.sbs&size=%size%",
-        "fileHash": "sha256-3148f76637f442a8205746d113702bb7da6adf5fa774b9fc312ebc12a905437d",
+        "fileHash": "sha256-09a36f14089ef9bdef46a017326bcbba9c9011a7c06c50c84237dfebbd250162",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 42530,
+        "fileSize": 54757,
         "status": 1,
         "language": "id",
         "authors": [
@@ -407,7 +407,7 @@
             "AnimeMovie",
             "OVA"
         ],
-        "version": 1,
+        "version": 8,
         "internalName": "KuronimeProvider",
         "description": "Kuronime",
         "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/KuronimeProvider.cs3",
@@ -415,10 +415,10 @@
     },
     {
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://layarasia.site&size=%size%",
-        "fileHash": "sha256-61eaa33c57bf5dc2247ca00780b508c82db5673451f9e4a7b88da9aff9785d10",
+        "fileHash": "sha256-82df91679bd753f62875c039dea12aebaeb82d8f61bc274bcc97fa5af2f74c89",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 54987,
+        "fileSize": 61336,
         "status": 1,
         "language": "id",
         "authors": [
@@ -429,7 +429,7 @@
             "TvSeries",
             "Movie"
         ],
-        "version": 3,
+        "version": 5,
         "internalName": "Layarasia",
         "description": "Layarasia",
         "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/Layarasia.cs3",
@@ -480,10 +480,10 @@
     },
     {
         "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/MovieBoxProvider/icon.png",
-        "fileHash": "sha256-902b30af1faf8af2144604a73e91df7dc1fb282ed53eabd9573494408f76b0fe",
+        "fileHash": "sha256-a3b95752a2d9a91fa87bad376cd51f8be9ab33ccd66dad3a561545687eac9847",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 41940,
+        "fileSize": 53839,
         "status": 1,
         "language": "id",
         "authors": [
@@ -493,7 +493,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 14,
+        "version": 68,
         "internalName": "MovieBoxProvider",
         "description": "Multi Language Movies and Series Provider",
         "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/MovieBoxProvider.cs3",
@@ -587,10 +587,10 @@
     },
     {
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://45.11.57.243&size=%size%",
-        "fileHash": "sha256-19eb074b5872bab77712d85dd1ef7cf67c3275c9f9da4fdb84e8fda7c4e0e07a",
+        "fileHash": "sha256-6f2846dca9a3db86cba60593cb302d6e5e2468ba4edeceac8f33e34995d8d16b",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 35125,
+        "fileSize": 35118,
         "status": 1,
         "language": "id",
         "authors": [
@@ -601,7 +601,7 @@
             "TvSeries",
             "Movie"
         ],
-        "version": 18,
+        "version": 19,
         "internalName": "Oppadrama",
         "description": "Oppadrama",
         "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/Oppadrama.cs3",
@@ -651,10 +651,10 @@
     },
     {
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://pencurimoviesubmalay26.site&size=%size%",
-        "fileHash": "sha256-a55bcd9a273d2fc85336546db5d4afac90856e3933aa44558354052de2443304",
+        "fileHash": "sha256-25d50c0e713acc65c8551cabbec92ef0aa3115bceb050de68ea76ad44caab16d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 36503,
+        "fileSize": 44587,
         "status": 1,
         "language": "id",
         "authors": [
@@ -664,7 +664,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 2,
+        "version": 4,
         "internalName": "Pmsm",
         "description": "PMSM (Pencuri Movie Sub Malay)",
         "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/Pmsm.cs3",
@@ -694,10 +694,10 @@
     },
     {
         "iconUrl": "https://showboxapissl.stsoso.com/static/images/favicon.png",
-        "fileHash": "sha256-b89b84b2a4f3cab7e41087bea711549f0c2ac7946e22a1d7cdcd81e229f72583",
+        "fileHash": "sha256-8f68b9109e0ec1656a19eb65e9aea7c15236c60d47772986b23fab7bc21bb22e",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 54770,
+        "fileSize": 55068,
         "status": 1,
         "language": "en",
         "authors": [
@@ -707,7 +707,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "ShowboxApiProvider",
         "description": "ShowBox API provider",
         "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/ShowboxApiProvider.cs3",
